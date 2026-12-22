@@ -4,14 +4,16 @@ plugins {
 }
 
 android {
-    namespace = "com.example.nativetutorial"
+    namespace = "com.fady.pulsefeed"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel=2
+        }
     }
 
     defaultConfig {
-        applicationId = "com.example.nativetutorial"
-        minSdk = 24
+        applicationId = "com.fady.pulsefeed"
+        minSdk = 26
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
@@ -52,4 +54,12 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.datastore.preferences)
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.androidx.compose.material.icons.extended)
+    testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.turbine)
 }

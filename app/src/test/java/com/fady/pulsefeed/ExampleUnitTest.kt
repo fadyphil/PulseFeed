@@ -1,4 +1,4 @@
-package com.example.nativetutorial
+package com.fady.pulsefeed
 
 import org.junit.Test
 

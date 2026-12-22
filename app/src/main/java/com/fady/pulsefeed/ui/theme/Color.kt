@@ -1,4 +1,4 @@
-package com.example.nativetutorial.ui.theme
+package com.fady.pulsefeed.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
